@@ -44,3 +44,15 @@
     - jl@lafuente.me
   licenses:
     - MPL-2.0
+- repo: vaur
+  srcname: pipeform
+  binname: pipeform
+  visiblename: pipeform
+  version: 0.2.1
+  origversion: 0.2.1-1
+  status: newest
+  summary: Terraform runtime terminal user interface
+  maintainers:
+    - kemelzaidan@aur
+  licenses:
+    - MPL-2.0
